@@ -1,4 +1,4 @@
-Slides from class are available [here](http://learning.caitlinmorris.net/creativecoding18/11.1_Slides.pdf)
+Slides from class are available [here](http://learning.caitlinmorris.net/creativecoding18/11.1_Slides.pdf).
 
 Assignment due 11.6:
 
